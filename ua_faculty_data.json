@@ -1,0 +1,1203 @@
+[
+  {
+    "name": "Xiaoming Guo",
+    "department": "",
+    "expertise_areas": [
+      "chemistry",
+      "catalysis",
+      "materials science",
+      "inorganic chemistry",
+      "organic chemistry"
+    ],
+    "keywords": [
+      "Chemistry",
+      "Catalysis",
+      "Materials science",
+      "Inorganic chemistry",
+      "Organic chemistry"
+    ],
+    "publications": [
+      "Effects of \u03b1,\u03b2-unsaturated aldehydes on the structural, oxidative, and digestive properties of oyster myofibrillar proteins during thermal processing",
+      "Graphite-Mediated Selective Li Recovery from Spent Ternary Cathodes toward Battery-Grade Li <sub>2</sub> CO <sub>3</sub>",
+      "A systematic structural characterization of sulfated polysaccharides from the brown alga Hizikia fusiforme",
+      "Thermal decomposition mechanisms and strategies for enhancing fluorine removal from polyvinylidene fluoride binders in Li-ion battery cathode materials",
+      "SHAP explainable PSO-CNN-BiLSTM for 6-hour prediction analysis of urban PM2.5 and O3 concentrations",
+      "Mechanism of iron (III) ion-induced gels of Ulva lactuca polysaccharides and application in probiotic encapsulation",
+      "Efficient separation and quantitative sleep evaluation of phospholipids and glycerides of Antarctic krill",
+      "Molecular interactions and gel network modulation in ionic polysaccharide-gelatin hydrogels for improved texture of skipjack tuna products",
+      "The role of molecular weight on chitosan and chitosan oligosaccharides in sleep regulation: Integrating network pharmacology and multi-omics analysis in Drosophila",
+      "Promotional effects of phosphotungstic acid on the alkali metals poisoning resistance of MnOx catalyst for NH3-SCR",
+      "Thermal Decomposition Mechanisms and Enhancing Fluorine Removal from Polyvinylidene Fluoride Binders in Lithium-Ion Battery Cathode Materials",
+      "Two types of catalytic sites of In2O3-Co3O4/CeO2 and their synergy for highly selective CO2 hydrogenation to methanol",
+      "Effect of Combined Addition of La and Sm on Mechanical Properties, Microstructure Evolution, and Electrochemical Behavior of Mg-3Zn-1Mn/Sn-0.5Ca Alloy",
+      "Clam-derived exosome-like nanovesicles alleviate alcohol-induced liver injury by improving mitochondrial function",
+      "Comparative Study on Mechanical Properties and Microstructure Evolution of Mg-3Zn-1Mn/Sn Alloy through Ca-La-Ce Addition",
+      "Acrolein scavengers and detoxification: From high-throughput screening of flavonoids to mechanistic study of epigallocatechin gallate",
+      "Impact of Samarium on Microstructural Evolution and Tribological Behavior of FeCoNiCr High-Entropy Alloys Fabricated by Laser Metal Deposition",
+      "Electric-field assisted cascade reactions to create alginate/carboxymethyl chitosan composite hydrogels with gradient architecture and reconfigurable mechanical properties",
+      "Revealing the dual impact of VOCs on recycled rubber workers: Health risk and odor perception",
+      "Competitive coordination assisted scalable fabrication of FITC\u2011nickel frameworks anchored nanofiber paper for colorimetric/fluorescent monitoring of shrimp freshness"
+    ],
+    "research_interests": "Chemistry, Catalysis, Materials science, Inorganic chemistry, Organic chemistry",
+    "collaboration_history": []
+  },
+  {
+    "name": "Peishi Jiang",
+    "department": "",
+    "expertise_areas": [
+      "environmental science",
+      "computer science",
+      "machine learning",
+      "geology",
+      "geography"
+    ],
+    "keywords": [
+      "Environmental science",
+      "Computer science",
+      "Machine learning",
+      "Geology",
+      "Geography"
+    ],
+    "publications": [
+      "Evaluating post-fire watershed response to varying burn severity and precipitation regimes using fully-distributed and integrated hydrologic models",
+      "Deciphering Watershed Transport Process: A Differentiable Hybrid SAS Function Approach",
+      "Inverse Mapping of the Collision Kernel and Wall Flux Scaling in a Tall Convection-Cloud Chamber Using Local Sensors and Knowledge-Informed Deep Learning",
+      "Probabilistic Diffusion Models Advance Extreme Flood Forecasting",
+      "A Two-Step Approach to Training Earth Scientists in AI",
+      "Allometric scaling of hyporheic respiration across basins in the Pacific Northwest USA",
+      "Climbing behavior and growth response of Mansoa alliacea to various support forms in vertical greening",
+      "Allometric Scaling of Hyporheic Respiration Across Basins in the Pacific Northwest United States",
+      "JAX\u2010CanVeg: A Differentiable Land Surface Model",
+      "Data and scripts associated with \u201cAllometric scaling of hyporheic respiration across basins in the Pacific Northwest USA\"",
+      "A Dynamic Graph Fusion Model for Wind Power Forecasting",
+      "A Spatio-Temporal Wind Power Forecasting Model Based on Graph Attention Network and Transformer\u00a0Encoder",
+      "Lambda-PFLOTRAN 1.0: a workflow for incorporating organic matter chemistry informed by ultra high resolution mass spectrometry into biogeochemical modeling",
+      "DRUM: Diffusion-based runoff model for probabilistic flood forecasting",
+      "Bridging Hydrological Ensemble Simulation and Learning Using Deep Neural Operators",
+      "Optimizing parameter learning and calibration in an integrated hydrological model: Impact of observation length and information",
+      "Deciphering the Role of Total Water Storage Anomalies in Mediating Regional Flooding",
+      "Learning Constitutive Relations From Soil Moisture Data via Physically Constrained Neural Networks",
+      "Comment on gmd-2024-34",
+      "Integrated Effects of Site Hydrology and Vegetation on Exchange Fluxes and Nutrient Cycling at a Coastal Terrestrial\u2010Aquatic Interface"
+    ],
+    "research_interests": "Environmental science, Computer science, Machine learning, Geology, Geography",
+    "collaboration_history": [
+      "Xingyuan Chen",
+      "Glenn Hammond",
+      "Peter Regier",
+      "Zhi Li",
+      "Pin Shuai",
+      "Kyongho Son",
+      "Yilin Fang",
+      "James Stegen",
+      "Nicholas Ward",
+      "Alexander Y. Sun"
+    ]
+  },
+  {
+    "name": "Xinyue Ye",
+    "department": "",
+    "expertise_areas": [
+      "computer science",
+      "geography",
+      "artificial intelligence",
+      "engineering",
+      "archaeology"
+    ],
+    "keywords": [
+      "Computer science",
+      "Geography",
+      "Artificial intelligence",
+      "Engineering",
+      "Archaeology"
+    ],
+    "publications": [
+      "Urban Planning in the Age of Agentic AI: Emerging Paradigms and Prospects",
+      "Advancing smart disaster response by leveraging social sensing and mobile technology",
+      "Integrating Spatiotemporal Vision Transformer into Digital Twins for High-Resolution Heat Stress Forecasting in Campus Environments",
+      "GENERATIVE AI FOR SAR-TO-OPTICAL IMAGE TRANSLATION: A SYSTEMATIC LITERATURE REVIEW (2021-2025)",
+      "Toward urban climate downscaling in the Houston metro area: An evaluation of the urban weather generator model",
+      "Beta Distribution Learning for Reliable Roadway Crash Risk Assessment",
+      "Exploring factors influencing user Re-ride intentions in shared autonomous shuttle vehicles",
+      "UQGNN: Uncertainty Quantification of Graph Neural Networks for Multivariate Spatiotemporal Prediction",
+      "WIP: Impact of the CHIPS &amp; Science Act on Engineering Education: Analyzing Funding Trends and Institutional Growth",
+      "Urban Synthetic Data for Whom? Shifting the Focus from Objects to People",
+      "ST-GraphNet: A Spatio-Temporal Graph Neural Network for Understanding and Predicting Automated Vehicle Crash Severity",
+      "Exploring the impact of urban morphology on heat stress: A high-resolution microclimate simulation study",
+      "Constraint-Aware Route Recommendation from Natural Language via Hierarchical LLM Agents",
+      "Human dynamics in GIScience: emerging opportunities, challenges, and the road toward SplatialAI",
+      "Artificial Intelligence in urban design: A systematic review",
+      "A Review of Advanced Joinery Methods for Lightweight Automotive Applications",
+      "Estimation of global and regional patterns of flows",
+      "GIScience in the era of Artificial Intelligence: a research agenda towards Autonomous GIS",
+      "Deep Learning Based Automated Delineation of Vestibular Schwannomas: Geometric and Dosimetric Validation",
+      "Correction: Advancing translational human dynamics research: bridging space, mind, and computational urban science in the era of GeoAI"
+    ],
+    "research_interests": "Computer science, Geography, Artificial intelligence, Engineering, Archaeology",
+    "collaboration_history": [
+      "Dongjie Wang",
+      "Tao Zhe",
+      "Wenjing Gong",
+      "Xiao Huang",
+      "Nathan Jacobs",
+      "Gongbo Liang",
+      "Cuiling Liu",
+      "Yangyang Xu",
+      "Subasish Das",
+      "R. Liu"
+    ]
+  },
+  {
+    "name": "Amobichukwu Chukwudi Amanambu",
+    "department": "",
+    "expertise_areas": [
+      "environmental science",
+      "hydrology (agriculture)",
+      "geography",
+      "geology",
+      "geotechnical engineering"
+    ],
+    "keywords": [
+      "Environmental science",
+      "Hydrology (agriculture)",
+      "Geography",
+      "Geology",
+      "Geotechnical engineering"
+    ],
+    "publications": [
+      "From Synoptic Forcing to Teleconnections: GWTC-2 Air-Mass Diagnostics and LSTM Predictability of Brazil\u2019s November 2023 Heat Wave",
+      "Combining deep learning and machine learning techniques to track air pollution in relation to vegetation cover utilizing remotely sensed data",
+      "Hydrological drought and floodplain disconnectivity: quantifying flow thresholds in a large coastal plain river",
+      "Recovery and Restoration of Disturbed Sand Bars of the Apalachicola River, Florida",
+      "Combining Deep Learning and Machine Learning Techniques to Track Air Pollution in Relation with Vegetation Cover Through Remote Sensing Data",
+      "Responses and Periodic Variations of Cosmic Ray Intensity and Solar Wind Speed to Sunspot Numbers",
+      "Flood susceptibility modeling and hazard perception in Rwanda",
+      "Estimation of annual average soil loss using the Revised Universal Soil Loss Equation (RUSLE) integrated in a Geographical Information System (GIS) of the Esil River basin (ERB), Kazakhstan",
+      "Comparing probabilistic and statistical methods in landslide susceptibility modeling in Rwanda/Centre-Eastern Africa",
+      "Spatial pattern assessment of Lake Kivu basin rivers water quality using National Sanitation Foundation Water Quality and Rivers Pollution Indices",
+      "Geogenic Contamination: Hydrogeochemical processes and relationships in Shallow Aquifers of Ibadan, South-West Nigeria",
+      "Water supply, sanitation and hygiene education in secondary schools in Ibadan, Nigeria",
+      "Geogenic contamination of groundwater in shallow aquifers in Ibadan, south-west Nigeria",
+      "Groundwater contamination in Ibadan, South-West Nigeria",
+      "Impacto da Agricultura na Vegeta\u00e7\u00e3o Ciliar dos Rios Ona e Orogun em Ibadan, Estado de Oyo (Nig\u00e9ria)",
+      "Geographical Analysis of Eateries in Ibadan North Local Government, Oyo state, Nigeria"
+    ],
+    "research_interests": "Environmental science, Hydrology (agriculture), Geography, Geology, Geotechnical engineering",
+    "collaboration_history": [
+      "Christiana Ndidi Egbinola",
+      "Ali Alruzuq",
+      "Jean Baptiste Nsengiyumva",
+      "Mashoukur Rahaman",
+      "Jane Southworth",
+      "Bewuket B. Tefera",
+      "Mohammad Reza Safaei",
+      "Md. Muyeed Hasan",
+      "Audrey Culver Smith",
+      "Joann Mossa"
+    ]
+  },
+  {
+    "name": "Leah Mungai",
+    "department": "University of Alabama",
+    "expertise_areas": [
+      "agriculture",
+      "geography",
+      "biology",
+      "ecology",
+      "archaeology"
+    ],
+    "keywords": [
+      "Agriculture",
+      "Geography",
+      "Biology",
+      "Ecology",
+      "Archaeology"
+    ],
+    "publications": [
+      "Mapping Tradeoffs and Synergies in Ecosystem Services as a Function of Forest Management",
+      "Spatial-temporal modeling of land-use dynamics at the agricultural-forest interface: insights from Ntchisi District, Malawi",
+      "Spatial-Temporal Modeling of Land-Use Dynamics at the Agricultural-Forest Interface: Insights from Ntchisi District, Malawi",
+      "Identifying opportunities for nature-based solutions with geospatialized life cycle assessments and fine-scale socioecological data",
+      "The role of agricultural extension services in promoting agricultural sustainability: a Central Malawi case study",
+      "Modeling Spatiotemporal Patterns of Land Use/Land Cover Change in Central Malawi Using a Neural Network Model",
+      "Replication dataset for Mungai, L.M.; Messina, J.P.; Zulu, L.C.; Qi, J.; Snapp, S. Modelling Spatiotemporal Patterns of Land Cover in Central Malawi Using a Neural Network Model. Remote Sens. 2022",
+      "Spatial Targeting of Agricultural Support Measures: Indicator-Based Assessment of Coverages and Leakages",
+      "Spatial Pattern of Agricultural Productivity Trends in Malawi",
+      "Nature-based agricultural solutions: Scaling perennial grains across Africa",
+      "Smallholder Farms and the Potential for Sustainable Intensification",
+      "Ratooning and perennial staple crops in Malawi. A review"
+    ],
+    "research_interests": "Agriculture, Geography, Biology, Ecology, Archaeology",
+    "collaboration_history": [
+      "Joseph P. Messina",
+      "Sieglinde S. Snapp",
+      "Leo C. Zulu",
+      "Ida N.S. Djenontin",
+      "R\u00e9gis Chikowo",
+      "B. G. Peter",
+      "Hazhir Karimi",
+      "Christina L. Staudhammer",
+      "Matthew D. Therrell",
+      "William Kleindl"
+    ]
+  },
+  {
+    "name": "Qiang (Jason) Zhang",
+    "department": "",
+    "expertise_areas": [
+      "medicine",
+      "computer science",
+      "engineering",
+      "artificial intelligence",
+      "physics"
+    ],
+    "keywords": [
+      "Medicine",
+      "Computer science",
+      "Engineering",
+      "Artificial intelligence",
+      "Physics"
+    ],
+    "publications": [
+      "Synergistic mechanisms of medullary cholinergic-serotonergic pathway interactions in regulating neuronal excitability and locomotor activities",
+      "An Iterative Learning Controller for a Switched Cooperative Allocation Strategy During Sit-to-Stand Tasks with a Hybrid Exoskeleton",
+      "Fault diagnosis method for rolling bearings under a small sample dataset based on improved WGAN-GP",
+      "Estimating Musculoskeletal Torque from Ultrasound Images with Regression and Sensor Alignment",
+      "Characterizing Stressors and Coping Strategies Among Caregivers of Patients with Severe Acute Brain Injury by Level of Distress",
+      "ArtVIP: Articulated Digital Assets of Visual Realism, Modular Interaction, and Physical Fidelity for Robot Learning",
+      "Towards Neurorobotic Interface for Finger Joint Angle Estimation: A Multi-Stage CNN-LSTM Network with Transfer Learning",
+      "Controlled Robot Language with Frame Semantics (FrameCRL) for Autonomous Context-Aware High-Level Planning",
+      "A deep learning method to predict ankle joint moment during walking at different speeds with ultrasound imaging: A framework for assistive devices control",
+      "Reinforcement Learning Methods for Assistive and Rehabilitation Robotic Systems: A Survey",
+      "Biomechanics-Informed Mechatronics Design of Comfort-Centered Portable Hip Exoskeleton: Actuator, Wearable Interface, Controller",
+      "Trinity: A Modular Humanoid Robot AI System",
+      "Towards Neurorobotic Interface for Finger Joint Angle Estimation: A Multi-Stage CNN-LSTM Network with Transfer Learning",
+      "Lower Limb Muscle Activities and Contractility during Stepping Response to Unexpected Waist-Pull Perturbations",
+      "Robust motion control based on model-based unknown system dynamics estimator for robot manipulators",
+      "Psychosocial Support Needs and Preferences Among Family Caregivers of ICU Patients with Severe Acute Brain Injury: A Qualitative Thematic Analysis",
+      "Effects of Paclobutrazol Seed Soaking on Non-Structural Carbohydrate and Grain Enrichment in Direct-Seeded Rice",
+      "A Symmetric Stiffness Matrix Design for\u00a0Robotic On-orbit Refueling Operations Control",
+      "AnkleImage - An ultrafast ultrasound image dataset to understand the ankle joint muscle contractility",
+      "AnkleImage - An ultrafast ultrasound image dataset to understand the ankle joint muscle contractility"
+    ],
+    "research_interests": "Medicine, Computer science, Engineering, Artificial intelligence, Physics",
+    "collaboration_history": []
+  },
+  {
+    "name": "Xiaoyan Hong",
+    "department": "",
+    "expertise_areas": [
+      "computer science",
+      "computer network",
+      "distributed computing",
+      "wireless",
+      "telecommunications"
+    ],
+    "keywords": [
+      "Computer science",
+      "Computer network",
+      "Distributed computing",
+      "Wireless",
+      "Telecommunications"
+    ],
+    "publications": [
+      "Cross-Version Evolution Detection for Dependency Structures of Operating System: A Graph Embedding-Based Approach",
+      "Photoionization Time Delays Probe Electron Correlations",
+      "Attosecond spectroscopy reveals spontaneous symmetry breaking in molecular photoionization",
+      "LSAQ: Layer-Specific Adaptive Quantization for Large Language Model Deployment",
+      "Photoionization time delays probe electron correlations",
+      "An Ad-Hoc Communication Assisted Distributed Particle Swarm Optimization Scheme for AUVs Underwater Search Task",
+      "Highly conductive anti-fouling anion exchange membranes with easy building and rebuilding of anti-bacteria structure for the electrodialysis desalination of high-salinity organic aqueous solutions",
+      "LSAQ: Layer-Specific Adaptive Quantization for Large Language Model Deployment",
+      "Observation of Laser-Assisted Dynamic Interference by Attosecond Controlled Photoelectron Spectroscopy",
+      "A Knowledge Graph Based Technology of Operating System Software Repository Evolution Analysis",
+      "AUV Networking: Addressing Positional Uncertainty in Underwater Environments",
+      "Genetic Testing Technology Assisting in the Diagnosis and Treatment of Multiple Suppurative Arthritis and Extensive Migratory Skin and Soft Tissue Infections Caused by Disseminated Staphylococcus aureus Disease: A Case Report and Review",
+      "An Enhancing VBF Protocol for AUVs: Integrating Uncertainty Management and Energy Efficiency",
+      "CSM-H-R: A Context Modeling Framework in Supporting Reasoning Automation for Interoperable Intelligent Systems and Privacy Protection",
+      "Fuzzy Logic-Based Adaptive Transmission Power Control for Autonomous Underwater Vehicles",
+      "CSM-H-R: A Context Modeling Framework in Supporting Reasoning Automation for Interoperable Intelligent Systems and Privacy Protection",
+      "A standards-based approach to enhancing interoperability of low-cost industrial IoT flood sensors for transportation system resilience",
+      "DQN for Smart Transportation Supporting V2V Mobile Edge Computing",
+      "Efficient Vehicle-Centric Networking for Ultra Dense Vehicle Communication in 5G Access",
+      "Vehicle-Crowd for Vehicular Fog Computing: An Empirical Study"
+    ],
+    "research_interests": "Computer science, Computer network, Distributed computing, Wireless, Telecommunications",
+    "collaboration_history": []
+  },
+  {
+    "name": "Md Rayhanur Rahman",
+    "department": "University of Alabama",
+    "expertise_areas": [
+      "computer science",
+      "computer security",
+      "programming language",
+      "biology",
+      "operating system"
+    ],
+    "keywords": [
+      "Computer science",
+      "Computer security",
+      "Programming language",
+      "Biology",
+      "Operating system"
+    ],
+    "publications": [
+      "Unveiling Malicious Logic: Towards a Statement-Level Taxonomy and Dataset for Securing Python Packages",
+      "Relative Positioning Based Code Chunking Method For Rich Context Retrieval In Repository Level Code Completion Task With Code Language Model",
+      "Relative Positioning Based Code Chunking Method For Rich Context Retrieval In Repository Level Code Completion Task With Code Language Model",
+      "Security Vulnerabilities in Software Supply Chain for Autonomous Vehicles",
+      "SoK: An empirical investigation of malware techniques in advanced persistent threat attacks",
+      "Mining temporal attack patterns from cyberthreat intelligence reports",
+      "If you cannot Measure it, you cannot Secure it. A Case Study on Metrics for Informed Choice of Security Controls",
+      "Towards a Taxonomy of Challenges in Security Control Implementation",
+      "ChronoCTI: Mining Knowledge Graph of Temporal Relations Among Cyberattack Actions",
+      "Implementation of Fuzzy Logic in Determining Dough Development Rate of Bakery Products",
+      "Adapting Inclusive Design Concepts in Developing Assistive Mobility Design System for PWDs Specific Community in Malaysia using Design Develop Research (DDR)",
+      "A Survey on Software Vulnerability Exploitability Assessment",
+      "Attackers reveal their arsenal: An investigation of adversarial techniques in CTI reports",
+      "Mining Temporal Attack Patterns from Cyberthreat Intelligence Reports",
+      "If You Cannot Measure it, You Cannot Secure it. A Case Study on Metrics for Informed Choice of Security Controls",
+      "What Are the Attackers Doing Now? Automating Cyberthreat Intelligence Extraction from Text on Pace with the Changing Threat Landscape: A Survey",
+      "Investigating co-occurrences of MITRE ATT\\&amp;CK Techniques",
+      "An investigation of security controls and MITRE ATT\\&amp;CK techniques",
+      "From Threat Reports to Continuous Threat Intelligence: A Comparison of Attack Technique Extraction Methods from Textual Artifacts",
+      "Why secret detection tools are not enough: It\u2019s not just about false positives - An industrial case study"
+    ],
+    "research_interests": "Computer science, Computer security, Programming language, Biology, Operating system",
+    "collaboration_history": [
+      "Laurie Williams",
+      "Brandon Wroblewski",
+      "Ishtiaq Rahman",
+      "Quinn Matthews",
+      "Brantley Morgan",
+      "Tim Menzies",
+      "Md Erfan",
+      "Setu Kumar Basak",
+      "Rezvan Mahdavi Hezaveh",
+      "A. E. Ryan"
+    ]
+  },
+  {
+    "name": "Kaiwen Chen",
+    "department": "",
+    "expertise_areas": [
+      "biology",
+      "cell biology",
+      "chemistry",
+      "immunology",
+      "biochemistry"
+    ],
+    "keywords": [
+      "Biology",
+      "Cell biology",
+      "Chemistry",
+      "Immunology",
+      "Biochemistry"
+    ],
+    "publications": [
+      "Effects of pH-Shifting, Pre-Heating, and Homogenization Combination on Mung Bean Protein: Structure, Dispersibility, Interfacial Adsorption, and Emulsion",
+      "Moisture migration, strain evolution, and cracking behavior of round bamboo during drying: A gradient structure-based study",
+      "Evolution of a Pyroptosis-Apoptosis crosstalk drives non-canonical inflammasome signalling",
+      "High-flux rattan biochar microreactor for efficient peroxymonosulfate activation via component-regulated structure engineering",
+      "Multidimensional bionic technology, LC-MS, GC-IMS combined with AHP-TOPSIS model to evaluate the impact of different processing methods on the quality of Gastrodia elata",
+      "Screening of LAB strains and their co-culture fermentation with Bacillus subtilis of Cili fruit substrate: impact on \u03b3-aminobutyric acid enrichment, key enzyme activities, bioactive and functional properties",
+      "<i>Camellia oleifera</i> oil: unveiling health benefits and exploring novel applications",
+      "Oil-in-water emulsions stabilized by hollow particles of zein and whey protein: Particle integrity, interfacial structure and interfacial adsorption",
+      "A bacterial network of T3SS effectors counteracts host pro-inflammatory responses and cell death to promote infection",
+      "TBK1 and IKK\u03b5 prevent premature cell death by limiting the activity of both RIPK1 and NLRP3 death pathways",
+      "Whey Protein Assemblies for the Encapsulation, Protection, and Delivery of Bioactive Components",
+      "Targeting the mevalonate pathway potentiates NUAK1 inhibition-induced immunogenic cell death and antitumor immunity",
+      "Whey Protein Hydrogels and Emulsion Gels with Anthocyanins and/or Goji Oil: Formation, Characterization and In Vitro Digestion Behavior",
+      "Facile synthesis of CoFe<sub>2</sub>O<sub>4</sub>@SiO<sub>2</sub> nanoparticles anchored on reduced graphene oxide for highly efficient electromagnetic wave absorption",
+      "Plasticity of cell death pathways ensures GSDMD activation during Yersinia pseudotuberculosis infection",
+      "Transverse shrinking and swelling of rattan: Hygro-deformation under simultaneous gradient constraints and shape",
+      "Shrinking and swelling of moso bamboo with different gradient variations: Effects of culm height and presence of pith",
+      "Functional Breads with Encapsulated Vitamin C and Fish Oil: Nutritional, Technological, and Sensory Attributes",
+      "Formation and characterization of cold-set whey protein gels induced by L-ascorbic acid/calcium for their encapsulation and release",
+      "Gasdermins as evolutionarily conserved executors of inflammation and cell death"
+    ],
+    "research_interests": "Biology, Cell biology, Chemistry, Immunology, Biochemistry",
+    "collaboration_history": []
+  },
+  {
+    "name": "Jinhui Wang",
+    "department": "",
+    "expertise_areas": [
+      "physics",
+      "materials science",
+      "optoelectronics",
+      "nanotechnology",
+      "quantum mechanics"
+    ],
+    "keywords": [
+      "Physics",
+      "Materials science",
+      "Optoelectronics",
+      "Nanotechnology",
+      "Quantum mechanics"
+    ],
+    "publications": [
+      "Operationsprinzipien und -strategien",
+      "Temperature-dependent refractive index of AlGaAs for quantum-photonic devices near the bandgap",
+      "Self\u2010Assembled Inorganic Nanomembrane Tubes: Rolled\u2010Up Piezoelectrics for Microacoustic Wave\u2010Based Actuators and Sensors",
+      "Converging paths for microscale energy storage and sensing",
+      "Optothermal Ice\u2013Water Interface Management for Cross-Scale Enrichment and Molecular Sensing",
+      "Validation of a new IVD-R compliant ELISA to measure soluble IL2R in ILD.",
+      "Si chiplet\u2013controlled 3D modular microrobots with smart communication in natural aqueous environments",
+      "Reconfigurable resonance trapping in single optical microresonators",
+      "Technology Roadmap of Micro/Nanorobots",
+      "Self-assembled inorganic tubular nanomembrane piezoelectrics for acoustic wave resonators",
+      "Switchable Photon-Plasmon Coupling in a Single-Nanoparticle-Perturbed Microcavity",
+      "An ultra-compact deterministic source of maximally entangled photon pairs",
+      "Bright quantum dot light sources using monolithic microlenses on gold back-reflectors",
+      "Gradient\u2010Metasurface\u2010Contact Photodetector for Visible\u2010to\u2010Near\u2010Infrared Spin Light",
+      "Monolithically integrated solid-state vertical organic electrochemical transistors switching between neuromorphic and logic functions",
+      "An ultra-compact deterministic source of maximally entangled photon pairs",
+      "Waveguide Microactuators Self\u2010Rolled Around an Optical Fiber Taper",
+      "Sodium storage of -Sn/TiO2/Sn/TiO2- Superlattice heterojunctions",
+      "Operationsprinzipien und -strategien",
+      "Optical Berry Phase in Micro/Nano-rings"
+    ],
+    "research_interests": "Physics, Materials science, Optoelectronics, Nanotechnology, Quantum mechanics",
+    "collaboration_history": []
+  },
+  {
+    "name": "Na Gong",
+    "department": "",
+    "expertise_areas": [
+      "materials science",
+      "microstructure",
+      "physics",
+      "metallurgy",
+      "composite material"
+    ],
+    "keywords": [
+      "Materials science",
+      "Microstructure",
+      "Physics",
+      "Metallurgy",
+      "Composite material"
+    ],
+    "publications": [
+      "Diabetes Prediction and Detection System Through a Recurrent Neural Network in a Sensor Device",
+      "Restoring Spectral Symmetry in Gradients: A Normalization Approach for Efficient Neural Network Training",
+      "Injectable Hyaluronic Acid Hydrogel Integrated with Hybrid Nanovesicles for Synergistic Enhancement of Transdermal Drug Delivery",
+      "Recent Advances in Thermal Interface Materials",
+      "Associations Between Serum RBP4/sRAGE and CKD Severity Implications for TGF-\u03b21/Smad3 Pathway and Clinical Utility",
+      "Unravelling Interfacial Bonding Mechanism\u00a0Under Heat Treatment in Hot Compression Bonding of Heterogeneous Stainless Steel and Mild Steel",
+      "Unravelling interfacial bonding mechanism\u00a0under heat treatment in hot compression bonding of heterogeneous stainless steel and mild steel",
+      "Application of data-driven methods for laser powder bed fusion of Ni-based superalloys: A review",
+      "A critical review of biomimetic structures via laser powder bed fusion: Toward multi-functional application",
+      "Corrigendum to \u201cHigh temperature oxidation resistance and thermodynamic properties of (TaNbZr)N and (TaNbZr)C quaternary ceramic coating\u201d [Corros. Sci.\u00a0237 (2024) 112315]",
+      "Achieving unexpected strength and ductility synergies in heterogeneous metastable lamellar steels",
+      "Design of tri-phase lamellar architectures for enhanced ductility in ultra-strong steel",
+      "High temperature oxidation resistance and thermodynamic properties of (TaNbZr)N and (TaNbZr)C quaternary ceramic coating",
+      "Insight into the cracking mechanism of super-elastic NiTi alloy fabricated by laser powder bed fusion",
+      "Corrosion resistance behavior of enhanced passivation Cr-modified rebars and their service life prediction based on Monte Carlo simulation",
+      "Ultra-Fine Bainite in Medium-Carbon High-Silicon Bainitic Steel",
+      "Unraveling the influence of Mo on the corrosion mechanism of Ni-advanced weathering steel in harsh marine atmospheric environments",
+      "Achieving high strength and high ductility of dual-phase steel via alternating lamellar microstructure",
+      "On Porosity and Its Mitigation and Closure in Additively Manufactured Alloys",
+      "Bayesian random persistence diagram generation: An application to material microstructure analysis"
+    ],
+    "research_interests": "Materials science, Microstructure, Physics, Metallurgy, Composite material",
+    "collaboration_history": [
+      "Huibin Wu",
+      "Shixuan Wang",
+      "Fengxia Wei",
+      "Kun Li",
+      "Yong Wang",
+      "L.E. Murr",
+      "Gang Niu",
+      "Dennis Tan Cheng Cheh",
+      "Jianbin Zhan",
+      "Chao Ding"
+    ]
+  },
+  {
+    "name": "Lingyan Kong",
+    "department": "",
+    "expertise_areas": [
+      "chemistry",
+      "starch",
+      "food science",
+      "organic chemistry",
+      "engineering"
+    ],
+    "keywords": [
+      "Chemistry",
+      "Starch",
+      "Food science",
+      "Organic chemistry",
+      "Engineering"
+    ],
+    "publications": [
+      "Effect of resistant starch type 5 on gut health through modulating gut microbiota",
+      "Noninvasive Microwave Imaging and Machine Learning to Assess Ripeness of Avocados",
+      "One-Step Compatibilization and Upcycling of Mixed Polyolefins Using a Dynamic Disulfide-Linked Bismaleimide Cross-Linker",
+      "Pea starch complexation with lipids and phenolic compounds for enhanced resistant starch content",
+      "Prediction of the 70-gene signature (MammaPrint) high versus low risk by nomograms among axillary lymph node positive (LN+) and negative (LN-) Chinese breast cancer patients, a retrospective study",
+      "Experimental and analytical evaluation of tensile behavior of FRP bars exposed to aggressive environments",
+      "Compatible interaction between potato starch and wheat starch: From the perspective of microstructure and physicochemical characteristics",
+      "Smartphone-based fundus imaging and computer vision analysis for monitoring retinopathy of prematurity in neonatal rats with and without lutein treatment",
+      "The association of dietary fiber intake with colorectal cancer and related risks: A literature review of recent research",
+      "Monitoring In Vivo Effect of a Nutritional Intervention in Neonatal Rats With Retinopathy of Prematurity",
+      "Food-grade synthetic and natural polymers for electrospinning/electrospraying encapsulation of bioactive compounds",
+      "Cost-Effective Method to Monitor in Vivo Changes in Neonatal Rats with Retinopathy of Prematurity",
+      "Enhancing water solubility of phytosterols through Co-amorphization with food-grade coformers",
+      "A CNN-Based Microwave Imaging System for Detecting Watermelon Ripeness",
+      "Electrospinning zein with theaflavin: Production, characterization, and application in active packaging for cold-fresh pork",
+      "Prediction of the 70-gene signature (MammaPrint) high versus low risk by nomograms among axillary lymph node positive (LN+) and negative (LN-) Chinese breast cancer patients, a retrospective study",
+      "Resistant starch, chronic kidney disease, and the gut microbiome: A mini\u2010review",
+      "Enhancing lutein stability and bioaccessibility with high internal phase emulsions stabilized by octenylsuccinylated starch",
+      "Emerging non-invasive microwave and millimeter-wave imaging technologies for food inspection",
+      "Optimization of Lutein Emulsion Stabilized by Octenylsuccinylated Starch-Soy Protein Isolate to Improve Lutein Stability and In Vitro Bioaccessibility"
+    ],
+    "research_interests": "Chemistry, Starch, Food science, Organic chemistry, Engineering",
+    "collaboration_history": [
+      "Libo Tan",
+      "Songnan Li",
+      "Yanqi Zhang",
+      "Nathan Jeong",
+      "Nolan McKibben",
+      "Hui Li",
+      "Raju Ahmmed",
+      "Zachary Choffin",
+      "Jie Lian",
+      "Ru Yao"
+    ]
+  },
+  {
+    "name": "Nicholas Magliocca",
+    "department": "",
+    "expertise_areas": [
+      "computer science",
+      "geography",
+      "economics",
+      "ecology",
+      "biology"
+    ],
+    "keywords": [
+      "Computer science",
+      "Geography",
+      "Economics",
+      "Ecology",
+      "Biology"
+    ],
+    "publications": [
+      "Uncertainty of water footprint estimates caused by harvested area inputs",
+      "The power of bridging decision scales: Model coupling for advanced climate policy analysis",
+      "Leverage points to pathways for the transformation of agri-food systems",
+      "Yield improvements reduced global crop water footprint (1972\u20132018), but further action needed for water sustainability",
+      "Does the Future Look Irrigated? Evaluating the Likelihood of Irrigation Adoption Within Alabama",
+      "A convergence research approach to resolving \u2018wicked problems\u2019: Lessons from an interdisciplinary research team in land use science",
+      "Identifying narco-trafficking landing zones using satellite imagery and geospatial indicators in Costa Rica",
+      "AGENTBLOCKS: a community platform for sharing, comparing, and improving reusable building blocks for (agent-based) models",
+      "AGENTBLOCKS: A Community Platform for Sharing, Comparing, and Improving Reusable Building Blocks for (Agent-Based) Models",
+      "A data pedigree system to support geospatial analyses of\u00a0human-environment interactions in data poor contexts",
+      "Power dynamics shape sustainability transitions in a modeled food system",
+      "Increasing behavioral richness and managing structural uncertainty in social-ecological system agent-based models",
+      "Does the Future Look Irrigated? Evaluating the Likelihood of Irrigation Adoption Within Alabama",
+      "Towards strategic interventions for global food security in 2050",
+      "Towards spatially disaggregated cocaine supply chain modeling",
+      "Central America\u2019s agro-ecological suitability for cultivating coca, <i>Erythroxylum</i> spp",
+      "The Need for Integrating Governance, Operations, and Social Dynamics into Water Supply/Distribution Modelling",
+      "Contrasting corn acreage trends in the Midwest and Southeast: The role of yield, climate, economics, and irrigation",
+      "Assessment of climate change impact on rainfed corn yield with adaptation measures in Deep South, US",
+      "Jaguar conservation is caught in the crossfire of America's 'War on Drugs'"
+    ],
+    "research_interests": "Computer science, Geography, Economics, Ecology, Biology",
+    "collaboration_history": [
+      "Mukesh Kumar",
+      "Hamid Moradkhani",
+      "Ruchie Pathak",
+      "Jennifer A. Devine",
+      "Kendra McSweeney",
+      "Steven E. Sesnie",
+      "Erik A. Nielsen",
+      "Tatiana Filatova",
+      "Amineh Ghorbani",
+      "L. A. M. Verbeek"
+    ]
+  },
+  {
+    "name": "Xiaowei Chen",
+    "department": "",
+    "expertise_areas": [
+      "medicine",
+      "biology",
+      "neuroscience",
+      "psychology",
+      "internal medicine"
+    ],
+    "keywords": [
+      "Medicine",
+      "Biology",
+      "Neuroscience",
+      "Psychology",
+      "Internal medicine"
+    ],
+    "publications": [
+      "Multimodal modeling of emotion regulation in interactive art therapy: EEG and PANAS-based dynamic simulation",
+      "Experimental Study on Long-Distance Atmospheric Propagation Characteristics of Supercontinuum Laser",
+      "Clinical outcomes of modified post\u2010transplantation cyclophosphamide versus granulocyte colony\u2010stimulating factor/anti\u2010thymocyte globulin\u2010based protocol in alternative donor transplantation for severe aplastic anaemia",
+      "Two-dimensional and three-dimensional ultrasonographic diagnosis of congenital auricular anomalies",
+      "Home Rehabilitation Experience and Influencing Factors in Frail Elderly Patients with Lumbar Spine Surgery: A Qualitative Study",
+      "Effect of levothyroxine on major adverse cardiovascular events in patients with hypothyroidism and cardiovascular disease",
+      "Analysis of Parameters on the Phase Distribution of Debris Clouds in Hypervelocity Impacts",
+      "Computational exploration and molecular dynamics simulations for investigating the potential inhibitory mechanism of amantadine on the ion channel activity of bovine viral diarrhea virus p7",
+      "Advances in \u03b1-Arylation of Carbonyl Compounds: Diaryliodonium Salts as Arylating Agents",
+      "Modeling student satisfaction in online learning using random forest",
+      "Effect of Comfortable Nursing Mode on Perioperative Nursing Effect and Quality of Life of Patients Undergoing Laparoscopic Myomectomy.",
+      "Comparative Study of Bu/Cy/ATG and Flu/Cy/ATG Conditioning Regimens for Unrelated Donor Hematopoietic Stem Cell Transplantation in Severe Aplastic Anemia",
+      "Prognostic value of non-obstructive coronary artery disease based on coronary computed tomography angiography in a long-term follow-up and multicenter study",
+      "Brain-wide 3D neuron detection and mapping with deep learning",
+      "Ziziphi Spinosae semen extract ameliorates insomnia by regulating hypothalamic GABA/Glu balance and gut microbiota Lactobacillus johnsonii",
+      "Understanding continued use of smart learning platforms: psychological wellbeing in an extended TAM-ISCM model",
+      "Burst firing represents learned composite stimuli in primary sensory cortices",
+      "Niuhuang jiedu prescription alleviates realgar-induced dopaminergic and GABAergic neurotoxicity in Caenorhabditis elegans",
+      "RNA splicing and alternative polyadenylation profile during sheep zygotic genome activation",
+      "A single-cell atlas reveals immune heterogeneity in anti-PD-1-treated non-small cell lung cancer"
+    ],
+    "research_interests": "Medicine, Biology, Neuroscience, Psychology, Internal medicine",
+    "collaboration_history": []
+  },
+  {
+    "name": "Jiaqi Gong",
+    "department": "",
+    "expertise_areas": [
+      "computer science",
+      "medicine",
+      "artificial intelligence",
+      "engineering",
+      "physics"
+    ],
+    "keywords": [
+      "Computer science",
+      "Medicine",
+      "Artificial intelligence",
+      "Engineering",
+      "Physics"
+    ],
+    "publications": [
+      "Clinically Interpretable Modeling of ACL Reconstruction Outcomes Using Confidence-Aware Gait Analysis",
+      "Molecular mechanisms and therapeutic implications of the sympathetic nervous system in bone-related disorders: a brain-bone axis perspective",
+      "Accurate wind speed prediction using a Variational AutoEncoder integrated with a sequence-to-sequence-bidirectional long short-term memory-encoder-decoder architecture",
+      "Clinically Interpretable Modeling of ACL Reconstruction Outcomes Using Confidence-Aware Gait Analysis",
+      "CLARE: Context-Aware, Interactive Knowledge Graph Construction from Transcripts",
+      "Reinforcement Learning Based Intrusion Detection Method for Power IoT",
+      "Role of the microbiota\u2013gut\u2013lung axis in the pathogenesis of pulmonary disease in children and novel therapeutic strategies",
+      "A Semi-Automated Framework for Flood Ontology Construction with an Application in Risk Communication",
+      "High-Intensity Focused Ultrasound Elevates Il-2rb on CD8+ T Cells: Enhancing JAK-STAT and IL-2 Efficacy in Triple-Negative Breast Cancer",
+      "Unifying Flood-Risk Communication: Empowering Community Leaders Through AI-Enhanced, Contextualized Storytelling",
+      "A Proof of Concept for Improving Estimates of Ungauged Basin Streamflow Via an LSTM-Based Synthetic Network Simulation Approach",
+      "Approximate Knowledge Graphs: Privacy-Preserving Healthcare Data Synthesis via LLM-Driven approximation",
+      "Advancing Data Quality for Healthcare AI: Integrating Google Earth and Community Data in Opioid Crisis Mitigation",
+      "DF-RAG: A Dual Federated Retrieval-Augmented Generation Framework for Collaborative Medical AI",
+      "StoryStudio: Enhancing Data Science Education with Explainable, Narrative-Driven Storytelling",
+      "A computational framework for longitudinal medication adherence prediction in breast cancer survivors: A social cognitive theory based approach",
+      "Platform-based BST-2-targeted microbubbles enhance HIFU therapy and effectively inhibit prostate cancer residual growth",
+      "A Wilkinson Power Divider with Novel Broadband Isolation Network",
+      "A Proof of Concept for Improving Estimates of Ungauged Basin Streamflow via an LSTM\u2010Based Synthetic Network Simulation Approach",
+      "Clinically relevant predictive modeling for personalized ACL reconstruction classification"
+    ],
+    "research_interests": "Computer science, Medicine, Artificial intelligence, Engineering, Physics",
+    "collaboration_history": [
+      "Xishi Zhu",
+      "Joseph M. Hart",
+      "Ryan Henry",
+      "Shenglin Li",
+      "Michal Zajac",
+      "Abel Andr\u00e9s Ram\u00edrez Molina",
+      "Devin K. Kelly",
+      "G. Kim",
+      "Yaqi Liu",
+      "Yu Jin"
+    ]
+  },
+  {
+    "name": "Haiyang Su",
+    "department": "",
+    "expertise_areas": [
+      "biology",
+      "nanotechnology",
+      "materials science",
+      "medicine",
+      "chemistry"
+    ],
+    "keywords": [
+      "Biology",
+      "Nanotechnology",
+      "Materials science",
+      "Medicine",
+      "Chemistry"
+    ],
+    "publications": [
+      "Systematic Metabolic Engineering of Oleaginous Yeast <i>Yarrowia lipolytica</i> for Efficient Synthesis of Polyketide 6-Methylsalicylic Acid",
+      "Waterflooding strategies for Cretaceous carbonate reservoirs with high permeability zones in the Middle East",
+      "Retraction notice to \u201cHistone demethylase KDM5A inhibits glioma cells migration and invasion by down regulating ZEB1\u201d [Biomed. Pharmacother. 99 (2018) 72\u201380]",
+      "Metabolic fingerprinting enables rapid, label-free histopathology in gastric cancer diagnosis and prognostic prediction",
+      "A self-assembling peptide-based hydrogel containing NF-<i>\u03ba</i>B inhibitors and NGF for peripheral nerve injury repair",
+      "Plasmonic alloys enhance metabolic fingerprints for rapid diagnosis and classification of myocardial infarction",
+      "Porous PtCu Alloys Decode Plasma Metabolic Fingerprints for the Recognition of Severe Community\u2010Acquired Pneumonia",
+      "Multifunctional Bimetallic Nanoreactors for Integrative Host\u2010Pathogen Analysis Toward Bloodstream Infection Diagnosis",
+      "mCTAformer: Improving Collateral Circulation Assessment in\u00a0Acute Ischemic Stroke Through a\u00a0Hybrid Multiple Phase Attention Module",
+      "Noble Metal Nanoparticle Assisted Mass Spectrometry for Metabolite\u2010Based In Vitro Diagnostics",
+      "Bile metabolic fingerprints distinguish biliary tract cancer from benign biliary diseases",
+      "Separate-layer balanced waterflooding development technology for thick and complex carbonate reservoirs in the Middle East",
+      "FOXA1 overexpression suppresses interferon signaling and immune response in cancer",
+      "Fast Label\u2010Free Metabolic Profile Recognition Identifies Phenylketonuria and Subtypes",
+      "Plasmonic Alloys Enhanced Metabolic Fingerprints for the Diagnosis of COPD and Exacerbations",
+      "Early Diagnosis and Prognosis Prediction of Pancreatic Cancer Using Engineered Hybrid Core\u2010Shells in Laser Desorption/Ionization Mass Spectrometry",
+      "Porous Noble Metal\u2010Based Nanomaterials in Biomedical Applications",
+      "Mesoporous Platinum Nanospheres for Sensitive Detection of Small Metabolites by Mass Spectrometry",
+      "A Self\u2010Enhancing Nanoreactor Reinforces Radioimmunotherapy by Reprogramming Nutrients and Redox Metabolisms",
+      "Janus Micro/Nanorobots in Biomedical Applications"
+    ],
+    "research_interests": "Biology, Nanotechnology, Materials science, Medicine, Chemistry",
+    "collaboration_history": [
+      "Kun Qian",
+      "Shouzhi Yang",
+      "Wanshan Liu",
+      "Ziyue Zhang",
+      "Lin Huang",
+      "Yong Li",
+      "Yida Huang",
+      "Jiao Wu",
+      "Xiaoyu Xu",
+      "Ruimin Wang"
+    ]
+  },
+  {
+    "name": "Valerie Trull",
+    "department": "University of Alabama",
+    "expertise_areas": [
+      "human trafficking",
+      "political science",
+      "criminology",
+      "law",
+      "the internet"
+    ],
+    "keywords": [
+      "Human trafficking",
+      "Political science",
+      "Criminology",
+      "Law",
+      "The Internet"
+    ],
+    "publications": [
+      "The Commercial Sexual Exploitation of Children",
+      "Human Trafficking and Child Welfare: A Discussion of Advocacy, Promising Practices, and Implications",
+      "The Commercial Sexual Exploitation of Children"
+    ],
+    "research_interests": "Human trafficking, Political science, Criminology, Law, The Internet",
+    "collaboration_history": [
+      "Javonda Williams",
+      "Chris Lim",
+      "Melody Higgins",
+      "Anneliese C. Bolland",
+      "December Guzzo"
+    ]
+  },
+  {
+    "name": "Katherine (Katie) L. Chiou",
+    "department": "",
+    "expertise_areas": [],
+    "keywords": [],
+    "publications": [],
+    "research_interests": "",
+    "collaboration_history": []
+  },
+  {
+    "name": "Lawrence Cappello",
+    "department": "",
+    "expertise_areas": [
+      "geography",
+      "demography",
+      "sociology",
+      "political science",
+      "law"
+    ],
+    "keywords": [
+      "Geography",
+      "Demography",
+      "Sociology",
+      "Political science",
+      "Law"
+    ],
+    "publications": [
+      "Gentrification and the South Bronx: Demographic and Socioeconomic Transformations in Bronx Community District #1",
+      "None of Your Damn Business : Privacy in the United States from the Gilded Age to the Digital Age",
+      "None of Your Damn Business",
+      "A New Long Island: Demographic, Economic, and Social Transformations in New York City's Historic Suburbs, 1990 - 2016 (revised)",
+      "Gentrification in Upper Manhattan? Demographic and Socioeconomic Transformations in Washington Heights/Inwood, 1990 - 2015",
+      "Gentrification in Northern Queens? Demographic and Socioeconomic Transformations in Jackson Heights and Corona, 1990 - 2016",
+      "How are 9/11-Era Veterans Faring in the Modern Economy? A Quantitative Study by Sex, Race, and Ethnicity 2005-2015",
+      "Educational Attainment in the United States and Six Major Metropolitan Areas, 1990-2010: A Quantitative Study by Race, Ethnicity, and Sex",
+      "In Harm\u2019s Way: The Lawrence Textile Strike Children\u2019s Affair"
+    ],
+    "research_interests": "Geography, Demography, Sociology, Political science, Law",
+    "collaboration_history": []
+  },
+  {
+    "name": "Bo Zhang",
+    "department": "",
+    "expertise_areas": [
+      "chemistry",
+      "materials science",
+      "chemical engineering",
+      "engineering",
+      "organic chemistry"
+    ],
+    "keywords": [
+      "Chemistry",
+      "Materials science",
+      "Chemical engineering",
+      "Engineering",
+      "Organic chemistry"
+    ],
+    "publications": [
+      "Construction of Modifiable Phthalocyanine-Based Covalent Organic Frameworks with Irreversible Linking for Efficient Photocatalytic CO2 Reduction",
+      "The impact of exercise interventions on cognitive frailty: a scoping review of outcomes and biological mechanisms",
+      "Browning in pure white <scp> <i>Auricularia cornea</i> </scp> \u2018Yumuer\u2019: identification and control management of conditional bacterial disease induced by <scp> <i>Pseudomonas canadensis</i> </scp>",
+      "Auditory perception-integrated depthwise separable convolution-transformer hybrid network for coal-gangue ratio recognition",
+      "Automatic root measurement: a lightweight method for measuring pea root length",
+      "Research on High-Temperature Damage Behavior of Super Martensitic Stainless Steel 04Cr13Ni5Mo Based on Finite Element Simulation",
+      "ZIF-8@SCC/AgNW nanocone coatings on Mg alloys for synergistic corrosion resistance and photodynamic antibacterial",
+      "Ionomer engineering for optimized water channels in industry-scale water electrolysis using non-noble metal catalyst",
+      "NEXN targeting MYOCD by facilitating EMT-related \u03b2-catenin nuclear translocation modulates the metastasis of hepatocellular carcinoma",
+      "Surface sulfonic-group bonded oxygen evolution catalyst for proton exchange membrane water electrolysis",
+      "Design and experimental implementation of LPV-based adaptive model predictive control for air-cooled fuel cell",
+      "High-Accuracy Measurement of Electrical Parameters Under Complex Grid Conditions Based on Quasi-Synchronous Sampling and a Sliding Window Model",
+      "Universal Low-Background Fluorophore Platform via Structural Reprogramming of Oxazine 1 with Julolidine for Activatable Probe Design",
+      "A data-driven approach to the generalization of free radical polymerization kinetic models <i>via</i> automated flow chemistry",
+      "Microstructural evolution and fatigue performance of 25CrMo4 steel remanufactured by high-speed laser cladding of Inconel 625 alloy",
+      "Modeling passive film breakdown in corroded Cu-containing Al\u2013Si alloy",
+      "Cross-condition domain adaptation for coal-gangue recognition with transfer learning and Mel spectrograms",
+      "Author response for \"A Data-Driven approach to the Generalization of Free Radical Polymerization Kinetic Models via Automated Flow Chemistry\"",
+      "Design of an Ultra-Wide Stopband Low-Pass Filter Based on Suspended Stripline",
+      "A novel mechanical stress related failure mechanism of the state-of-the-art SiC double trench MOSFET under surge current stress"
+    ],
+    "research_interests": "Chemistry, Materials science, Chemical engineering, Engineering, Organic chemistry",
+    "collaboration_history": [
+      "Xinyu Cheng",
+      "Shanguo Yang",
+      "Houguang Liu",
+      "Kai Sun",
+      "Ali Asghar",
+      "Vianna F. Jafari",
+      "Tanja Junkers",
+      "Xiaochuan Deng",
+      "Xin Zhou",
+      "Shaowei Yang"
+    ]
+  },
+  {
+    "name": "Jonathan Frame",
+    "department": "University of Alabama",
+    "expertise_areas": [
+      "computer science",
+      "environmental science",
+      "artificial intelligence",
+      "geology",
+      "geography"
+    ],
+    "keywords": [
+      "Computer science",
+      "Environmental science",
+      "Artificial intelligence",
+      "Geology",
+      "Geography"
+    ],
+    "publications": [
+      "Reclaiming First Principles: A Differentiable Framework for Conceptual Hydrologic Models",
+      "Reclaiming First Principles: A Differentiable Framework for Conceptual Hydrologic Models",
+      "Physics\u2010Informed, Differentiable Hydrologic Models for Capturing Unseen Extreme Events",
+      "The <scp>NextGen</scp> Water Resources Modeling Framework: Community Innovation at the Intersection of Hydrologic, Data and Computer Sciences",
+      "Time fractional Saint Venant equations reveal the physical basis of hydrograph retardation through model comparison and field data",
+      "SWAT Machine Learning-Integrated Modeling for Ranking Watershed Vulnerability to Climate Variability and Land-Use Change in Alabama, USA, in 1990\u20132023",
+      "Enhanced river planform analysis using deep learning and medial axis transform with Sentinel 1A imagery",
+      "Climate driven hydrologic nonstationarity patterns across the Contiguous United States",
+      "A Proof of Concept for Improving Estimates of Ungauged Basin Streamflow Via an LSTM-Based Synthetic Network Simulation Approach",
+      "A Proof of Concept for Improving Estimates of Ungauged Basin Streamflow via an LSTM\u2010Based Synthetic Network Simulation Approach",
+      "Physics-informed, Differentiable Hydrologic\u00a0 Models for Capturing Unseen Extreme Events \u00a0",
+      "Machine Learning for a Heterogeneous Water Modeling Framework",
+      "Comment on egusphere-2024-3235",
+      "On the predictability of turbulent fluxes from land: PLUMBER2 MIP experimental description and preliminary results",
+      "A brief hydrological description of the San Gabriel Mountains National Monument expansion",
+      "Rapid inundation mapping using the US National Water Model, satellite observations, and a convolutional neural network",
+      "Rapid Inundation Mapping Using the US National Water Model, Satellite Observations, and a Convolutional Neural Network",
+      "A Proof of Concept for Improving Estimates of Ungauged Basin Streamflow Via an LSTM-Based Synthetic Network Simulation Approach",
+      "AORC atmospheric forcing data across CAMELS US basins, 1980 - 2024",
+      "Improving Physics-informed, Differentiable Hydrologic Models for Capturing Unseen Extreme Events"
+    ],
+    "research_interests": "Computer science, Environmental science, Artificial intelligence, Geology, Geography",
+    "collaboration_history": [
+      "Yalan Song",
+      "Kamlesh Sawadekar",
+      "Ming Pan",
+      "Andrew W. Wood",
+      "Trupesh Patel",
+      "Chaopeng Shen",
+      "Nels Frazier",
+      "Abel Andr\u00e9s Ram\u00edrez Molina",
+      "James Halgren",
+      "Jiaqi Gong"
+    ]
+  },
+  {
+    "name": "Jia Zhao",
+    "department": "",
+    "expertise_areas": [
+      "chemistry",
+      "biology",
+      "biochemistry",
+      "genetics",
+      "gene"
+    ],
+    "keywords": [
+      "Chemistry",
+      "Biology",
+      "Biochemistry",
+      "Genetics",
+      "Gene"
+    ],
+    "publications": [
+      "MOTS\u2011c protects against placental injury via Nrf2 activation in hypoxia\u2011induced intrauterine growth restriction mice",
+      "A Unifying Equation for Fermentation Sustainability across the Titer-Rate-Yield Landscape",
+      "Synteny plot quality control with SyntenyQC",
+      "A Unifying Equation for Fermentation Sustainability across the Titer-Rate-Yield Landscape",
+      "Artificial intelligence\u2013powered biofoundries for protein engineering and metabolic engineering",
+      "Author response for \"Enzymatic Trifluoropropylation by a Trifluoropropyl S-Adenosylmethionine Analogue\"",
+      "Sustainable Triacetic Acid Lactone Production from Sugarcane by Fermentation and Crystallization",
+      "Correction to \u201cMarine Sponge-Derived Alkaloid Induces Mitochondrial Dysfunction and Inhibits the PI3K/AKT/mTOR Signaling Pathway against Burkitt\u2019s Lymphoma\u201d",
+      "Enzyme specificity prediction using cross-attention graph neural networks",
+      "Acidic transcription factors position the genome at nuclear speckles through transcription dependent and independent mechanisms",
+      "Open Enzyme Database: a community-wide repository for sharing enzyme data",
+      "Generating Broad-Spectrum Resistance to ALS-Inhibiting Herbicides in Rice by CRISPR/Cas9-Mediated NHEJ",
+      "Exploration of the mechanism of PCOS induced by microenvironmental changes in follicular fluid based on 16\u00a0S rRNA and metabolomics",
+      "A Versatile Enzymatic Pathway for Modification of Peptide C-Termini",
+      "Proof\u2010of\u2010Concept Roll\u2010to\u2010Roll Fabrication of Antimicrobial Textiles by Polydopamine\u2010Assisted Electroless Silver Plating",
+      "Antioxidant activity, DFT simulations, molecular docking studies of thiazole Schiff base derivatives with 2-hydrazinylthiazole unit: Effect of halogen atoms",
+      "Characterisation of tonoplast intrinsic proteins in birch: BpTIP1;3 confers drought tolerance by regulating the scavenging of reactive oxygen species",
+      "A Unified Mechanism Reveals the Evolutionary Origin of Enoyl Isomerases",
+      "Sustainable Triacetic Acid Lactone Production from Sugarcane by Fermentation and Crystallization",
+      "The genesis, evolution, and geomorphological significance of the Kangkong Paleolake in the PhungQu Basin of southern Tibet"
+    ],
+    "research_interests": "Chemistry, Biology, Biochemistry, Genetics, Gene",
+    "collaboration_history": [
+      "Sarang S. Bhagwat",
+      "Jeremy S. Guest",
+      "Christopher V. Rao",
+      "Vijay Singh",
+      "Marco Nazareno Dell\u2019Anna",
+      "Yalin Li",
+      "Mingfeng Cao",
+      "Emma C. Brace",
+      "Sunil S. Bhagwat",
+      "George W. Huber"
+    ]
+  },
+  {
+    "name": "Yuhui Yao",
+    "department": "",
+    "expertise_areas": [
+      "medicine",
+      "biology",
+      "cancer research",
+      "internal medicine",
+      "cancer"
+    ],
+    "keywords": [
+      "Medicine",
+      "Biology",
+      "Cancer research",
+      "Internal medicine",
+      "Cancer"
+    ],
+    "publications": [
+      "Corrigendum to \u201cRepolarization of macrophages to improve sorafenib sensitivity for combination cancer therapy\u201d [Acta Biomaterialia 162 (2023) 98\u2013109]",
+      "Extensive cross-reactive T cell epitopes across SARS-CoV-2 Omicron variant spikes with finite immune evasion mutations",
+      "182P EDlL3+ CAFs promote lymph node metastasis by disrupting lymphatic endothelial barriers in breast cancer",
+      "Huaier overcomes tumor-induced immunosuppression in colorectal cancer by activating MHC I and CD8+ T cells",
+      "Prognostic and therapeutic implications related to glycosylation profiles of cancer-associated fibroblasts in colorectal cancer: insights from single-cell and bulk transcriptomics",
+      "Nucleoporin 188 as a Predictive Biomarker of Poor Prognosis in Muscle-invasive Bladder Cancer",
+      "ASO Visual Abstract: Surgical and Oncologic Outcomes of Tumescence and Sharp Dissection Versus Electrocautery Dissection in Minimal Access Nipple-Sparing Mastectomy with Immediate Prosthesis Breast Reconstruction: A Real-World Retrospective Cohort Study",
+      "Ferroptosis-disulfidptosis-related CHMP6 is a clinico-immune target in colorectal cancer",
+      "New strategy for liquid nitrogen treatment: Dual cotton swab combined cryotherapy",
+      "Folate metabolism-associated CYP26A1 is a clinico-immune target in colorectal cancer",
+      "Surgical and Oncologic Outcomes of Tumescence and Sharp Dissection Versus Electrocautery Dissection in Minimal-Access Nipple-Sparing Mastectomy with Immediate Prosthesis Breast Reconstruction: A Real-World Retrospective Cohort Study",
+      "Efficient on-demand cuproptosis induction against triple-negative breast cancer via dual-responsive black phosphorus nanosheet",
+      "YTHDC2 manipulates anti-tumoral macrophage polarization and predicts favorable outcomes in triple negative breast cancer",
+      "Folate Metabolism in Colorectal Cancer Reveals Links Between Clinical and Immune Traits, Identifying CYP26A1 as a Target",
+      "MSAF-UNet: A Robust Segmentation Method Integrating Traditional Image Processing and Multi-Scale Attention Fusion",
+      "Traditional Medicine Huaier Overcomes Immunosuppressive Microenvironments in Colorectal Cancer by Augmenting Mhc I-Dependent Antigen Presentation and Reinvigorating T Cell Cytotoxicity",
+      "614MO A phase II study of Becotatug (JMT101) in combination with osimertinib (Osi) in patients (pts) with classical EGFR-mutated non-small cell lung cancer (NSCLC) (BOOSTER Study)",
+      "YTHDF2 favors protumoral macrophage polarization and implies poor survival outcomes in triple negative breast cancer",
+      "137MO Phase II study of becotarug (JMT101) combined with osimertinib in patients (pts) with locally advanced or metastatic NSCLC harboring EGFR exon 20 insertion (ex20ins) mutations (BECOME study)",
+      "[Lithocholic acid decreases mRNA stability of nuclear receptor PPAR<i>\u03b1</i> by upregulating miR-21 expression in hepatoma HepG2 cells]."
+    ],
+    "research_interests": "Medicine, Biology, Cancer research, Internal medicine, Cancer",
+    "collaboration_history": [
+      "Yifei Zhu",
+      "Jiayu Chen",
+      "Yuxue Li",
+      "Yaxian Wang",
+      "Huixia Huang",
+      "Keji Chen",
+      "Ping Wei",
+      "Dawei Li",
+      "Zijuan Hu",
+      "Songyin Huang"
+    ]
+  },
+  {
+    "name": "Shenglin Li",
+    "department": "",
+    "expertise_areas": [
+      "chemistry",
+      "catalysis",
+      "materials science",
+      "inorganic chemistry",
+      "organic chemistry"
+    ],
+    "keywords": [
+      "Chemistry",
+      "Catalysis",
+      "Materials science",
+      "Inorganic chemistry",
+      "Organic chemistry"
+    ],
+    "publications": [
+      "Promoting the side-chain mechanism of the aromatic cycle in H-ZSM-5 zeolites by a second proximate acid site",
+      "An Efficient, Stable Hierarchical Zeolite for CO <sub>2</sub> Hydrogenation to Light Olefins",
+      "Construction of Single\u2010Cluster Rhodium Catalyst for Efficient CO <sub>2</sub> Hydrogenation to Ethanol",
+      "Construction of Single\u2010Cluster Rhodium Catalyst for Efficient CO <sub>2</sub> Hydrogenation to Ethanol",
+      "Anode-Protective Covalent Organic Framework Layer with Synergistic Cation\u2013Anion Regulation for Dendrite-Free Lithium Metal Batteries",
+      "Revealing the active phase of ZnFe2O4 catalyst for CO2 hydrogenation to methanol",
+      "Low-temperature CO2 hydrogenation to aromatics over ZnZrO integrated with boron-modified ZSM-5",
+      "A DFT study on the active surfaces of the ZnGa2O4 spinel catalyst for CO2 hydrogenation to methanol",
+      "An experimental and computational investigation on structural evolution of the In2O3 catalyst during the induction period of CO2 hydrogenation",
+      "Efficient Conversion of Glucose into Lactic Acid over the Lewis Acidity Enhanced Sn-Beta Catalyst",
+      "Enhancing hydrogen embrittlement resistance through chemical heterogeneity in austenite of medium Mn steel",
+      "Simulation study on parameter dependence of dynamic osteocyte response under low-magnitude high-frequency vibration",
+      "Promoting the side-chain mechanism of the aromatic cycle in H-ZSM-5 zeolites by a second proximate acid site",
+      "Effects of oxygen vacancy formation energy and Pt doping on the CO<sub>2</sub> hydrogenation activity of In<sub>2</sub>O<sub>3</sub> catalysts",
+      "A Dft Study on the Active Surfaces of the Znga2o4 Spinel Catalyst for Co2 Hydrogenation to Methanol",
+      "Scaling relations of CO<sub>2</sub> hydrogenation and dissociation on single metal atom doped In<sub>2</sub>O<sub>3</sub> catalysts with promoted oxygen vacancy sites",
+      "The role of ambient and cryogenic pre-strain on hydrogen embrittlement of a FeNiCoCr high-entropy alloy: A comparative study",
+      "Computer-aided design of Pt/In <sub>2</sub> O <sub>3</sub> single-atom catalysts for CO <sub>2</sub> hydrogenation to methanol",
+      "Author response for \"Computer-aided design of Pt/In2O3 single-atom catalysts for CO2 hydrogenation to methanol\"",
+      "Outcomes and adverse events for spinal synovial cysts surgical treatment: a systematic review and meta-analysis"
+    ],
+    "research_interests": "Chemistry, Catalysis, Materials science, Inorganic chemistry, Organic chemistry",
+    "collaboration_history": [
+      "Peng Gao",
+      "Yuanjie Bao",
+      "Xin Xin",
+      "Hao Wang",
+      "Xianni Bu",
+      "Jiong Li",
+      "Zhangqian Wei",
+      "Ziqi Tang",
+      "Yuchen Wang",
+      "Chengguang Yang"
+    ]
+  },
+  {
+    "name": "Lisa Duan",
+    "department": "",
+    "expertise_areas": [
+      "biology",
+      "gene",
+      "genetics",
+      "computational biology",
+      "genome"
+    ],
+    "keywords": [
+      "Biology",
+      "Gene",
+      "Genetics",
+      "Computational biology",
+      "Genome"
+    ],
+    "publications": [
+      "A common flanking variant is associated with enhanced stability of the FGF14-SCA27B repeat locus",
+      "Genomic data in the All of Us Research Program",
+      "Beyond the exome: What\u2019s next in diagnostic testing for Mendelian conditions",
+      "Centers for Mendelian Genomics: A decade of facilitating gene discovery",
+      "Centers for Mendelian Genomics: A decade of facilitating gene discovery",
+      "Molecular outcomes, clinical consequences, and genetic diagnosis of Oculocutaneous Albinism in Pakistani population",
+      "MECR Mutations Cause Childhood-Onset Dystonia and Optic Atrophy, a Mitochondrial Fatty Acid Synthesis Disorder",
+      "Autosomal-Dominant Multiple Pterygium Syndrome Is Caused by Mutations in MYH3",
+      "De Novo Mutations in NALCN Cause a Syndrome Characterized by Congenital Contractures of the Limbs and Face, Hypotonia, and Developmental Delay",
+      "Widespread Genomic Signatures of Natural Selection in Hominid Evolution",
+      "Use of shotgun proteomics for the identification, confirmation, and correction of <i>C. elegans</i> gene annotations",
+      "Targeted discovery of novel human exons by comparative genomics",
+      "Characterization and predictive discovery of evolutionarily conserved mammalian alternative promoters",
+      "Altered transcription in yeast expressing expanded polyglutamine",
+      "Point Mutations Identify a Conserved Region of the<i>Saccharomyces cerevisiae AFR1</i>Gene That Is Essential for Both the Pheromone Signaling and Morphogenesis Functions",
+      "Dominant-Negative Mutations in the G-Protein-Coupled \u03b1-Factor Receptor Map to the Extracellular Ends of the Transmembrane Segments",
+      "Afr1p Regulates the Saccharomyces cerevisiae \u03b1-Factor Receptor by a Mechanism That Is Distinct From Receptor Phosphorylation and Endocytosis",
+      "Two New S-Phase-Specific Genes fromSaccharomyces cerevisiae",
+      "<i>AFR1</i>Promotes Polarized Apical Morphogenesis in<i>Saccharomyces cerevisiae</i>",
+      "Malignant recurrence of childhood cerebellar astrocytoma"
+    ],
+    "research_interests": "Biology, Gene, Genetics, Computational biology, Genome",
+    "collaboration_history": []
+  },
+  {
+    "name": "Boyi Zhuang",
+    "department": "University of Alabama",
+    "expertise_areas": [
+      "economics",
+      "business",
+      "actuarial science",
+      "microeconomics",
+      "econometrics"
+    ],
+    "keywords": [
+      "Economics",
+      "Business",
+      "Actuarial science",
+      "Microeconomics",
+      "Econometrics"
+    ],
+    "publications": [
+      "Whoops! It Happened Again: Demand for Insurance That Covers Multiple Risks",
+      "Risk apportionment: The dual story",
+      "Risk\u2010Taking\u2010Neutral Background Risks",
+      "Measuring higher order ambiguity preferences",
+      "ON THE ROBUSTNESS OF HIGHER ORDER RISK PREFERENCES",
+      "Greater Mutual Aggravation",
+      "Greater Mutual Aggravation",
+      "Greater Mutual Aggravation",
+      "Protection Against Future Risk: A Two-Period Model for Insurance and Saving/Borrowing",
+      "On the Robustness of Higher Order Risk Preferences",
+      "Risk Aversion and Risk Premiums with Dependent Risks",
+      "Behavioral insurance: Theory and experiments",
+      "Portfolio Choice and Ambiguous Background Risk",
+      "Lattices and Lotteries in Apportioning Risk",
+      "Consistency of Higher Order Risk Preferences",
+      "Uncertain Bequest Needs and Long\u2010Term Insurance Contracts",
+      "When Ross meets Bell: The linex utility function",
+      "Higher-Order Risk Attitudes",
+      "Risk Measures and Attitudes",
+      "The Theory of Insurance Demand"
+    ],
+    "research_interests": "Economics, Business, Actuarial science, Microeconomics, Econometrics",
+    "collaboration_history": [
+      "Louis Eeckhoudt",
+      "Cary Deck",
+      "Sebastian Ebert",
+      "Diego Nocetti",
+      "Liang Hong",
+      "Andreas Richter",
+      "Boyi Zhuang",
+      "Roger J. A. Laeven",
+      "Guenter Franke",
+      "Richard C. Stapleton"
+    ]
+  }
+]

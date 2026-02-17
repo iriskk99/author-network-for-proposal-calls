@@ -8,7 +8,7 @@ echo ""
 echo "检查依赖..."
 pip install -q streamlit openai networkx requests pandas PyPDF2 2>/dev/null || {
     echo "安装依赖..."
-    pip install -r requirements_web.txt
+    pip install -r requirements.txt
 }
 
 echo ""

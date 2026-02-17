@@ -21,7 +21,7 @@ pip install openai networkx requests pandas
 
 ```bash
 # 安装 Web 应用所有依赖
-pip install -r requirements_web.txt
+pip install -r requirements.txt
 
 # 或者安装所有依赖
 pip install -r requirements.txt
@@ -106,7 +106,7 @@ source venv/bin/activate
 # venv\Scripts\activate
 
 # 安装依赖
-pip install -r requirements_web.txt
+pip install -r requirements.txt
 ```
 
 ---

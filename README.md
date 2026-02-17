@@ -15,7 +15,7 @@
 ### 1. 安装依赖
 
 ```bash
-pip install -r requirements_web.txt
+pip install -r requirements.txt
 ```
 
 ### 2. 运行 Web 应用
@@ -43,8 +43,7 @@ streamlit run app.py
 ├── openalex_author_fetcher.py  # OpenAlex API 集成
 ├── faculty_data_collector.py    # 教师数据收集
 ├── generate_full_report.py      # 报告生成脚本
-├── requirements.txt             # 基础依赖
-├── requirements_web.txt        # Web 应用依赖
+├── requirements.txt             # 所有依赖（包括 Web 应用）
 └── README.md                   # 本文件
 ```
 
@@ -105,7 +104,7 @@ pip install streamlit openai networkx pandas PyPDF2 pdfplumber
 或使用 requirements 文件：
 
 ```bash
-pip install -r requirements_web.txt
+pip install -r requirements.txt
 ```
 
 ## 使用示例

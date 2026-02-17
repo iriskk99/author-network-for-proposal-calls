@@ -1,9 +1,17 @@
+# Core dependencies
 networkx>=3.0
 requests>=2.31.0
 pandas>=2.0.0
 
 # For LLM integration
 openai>=1.0.0
+
+# Web application framework
+streamlit>=1.28.0
+
+# PDF processing (both included for better compatibility)
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
 
 # For Excel export (optional)
 # openpyxl>=3.1.0
